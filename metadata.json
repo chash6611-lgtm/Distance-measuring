@@ -1,0 +1,7 @@
+{
+  "name": "푸른별빛하늘 이동거리측정기",
+  "description": "골프 비거리 측정, 등산 경로 추적, 직선 거리 및 칼로리 소모량을 계산하는 간결한 이동 거리 측정기입니다.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
